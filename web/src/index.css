@@ -1,0 +1,80 @@
+:root {
+  --bg: #0E0F13;
+  --panel: #15161E;
+  --panel-border: #2A2C3A;
+  --text: #C9CBD4;
+  --text-heading: #F4F5FB;
+  --text-dim: #7D7F8E;
+  --accent: #7C9CFF;
+  --accent-bg: rgba(124, 156, 255, 0.12);
+  --success: #58D29E;
+  --danger: #E05F63;
+
+  --sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, 'SF Mono', Consolas, monospace;
+
+  font: 14px/1.55 var(--sans);
+  color: var(--text);
+  background: var(--bg);
+  color-scheme: dark;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body,
+html,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--text-heading);
+  font-weight: 500;
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+code {
+  font-family: var(--mono);
+  background: var(--accent-bg);
+  color: var(--text-heading);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+button {
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 500;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--panel-border);
+  background: var(--panel);
+  color: var(--text-heading);
+  cursor: pointer;
+  transition: all 120ms ease;
+}
+
+button:hover:not(:disabled) {
+  background: var(--accent-bg);
+  border-color: var(--accent);
+}
+
+button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
