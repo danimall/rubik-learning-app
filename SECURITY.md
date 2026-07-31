@@ -3,7 +3,7 @@
 ## Reporting a vulnerability
 
 Please report suspected vulnerabilities through
-[GitHub private vulnerability reporting](https://github.com/danimall/rubik/security/advisories/new).
+[GitHub private vulnerability reporting](../../security/advisories/new).
 If that option is unavailable, open a minimal issue requesting a private
 contact channel. Do not include exploit details or sensitive information in
 the issue.
